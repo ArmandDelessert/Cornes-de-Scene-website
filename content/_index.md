@@ -9,6 +9,13 @@ Bienvenue sur le site officiel des **Cornes de Scène** !
 
 Créée en 2023 par un petit groupe d'anciens membres de la jeunesse de Forel (Lavaux), **Les Cornes de Scène** est une troupe de théâtre amateur née de l'envie de continuer à jouer ensemble. Le théâtre les avait enthousiasmés durant leurs années à la jeunesse, à la société de gym ou encore au chœur d'hommes. La troupe a la chance de compter parmi ses membres **Jean-Michel Gavin**, écrivain et metteur en scène local, qui les accompagne depuis le début de l'aventure.
 
+## Programme de 2027
+
+Nous jouerons notre prochaine pièce les **vendredi 21 et samedi 22 mai 2027**.
+Il s'agira de la pièce "**Casser la baraque**" écrite par Dann !
+
+Nous nous réjouissons déjà de vous voir nombreux à cette occasion !
+
 ## Nos précédentes pièces
 
 - Participation à la pièce [La légende de Forel](https://forel-lavaux-2026.ch/spectacle.php) – Spécialement écrite par Jean-Michel Gavin pour les 200 ans de la commune de Forel (Lavaux).
